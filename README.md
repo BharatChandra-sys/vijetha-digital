@@ -752,3 +752,8 @@ Pull request titles must follow Conventional Commits: `feat:`, `fix:`, `docs:`, 
 Proprietary software. All rights reserved.
 
 Copyright 2026 Vijetha Digital. Unauthorised copying, distribution, modification, or use of this software, in whole or in part, without prior written permission is strictly prohibited.
+
+## Contributors
+
+- Bodapati Bharat Chandra ([@BharatChandra-sys](https://github.com/BharatChandra-sys))
+- [@chandu1234678](https://github.com/chandu1234678)
